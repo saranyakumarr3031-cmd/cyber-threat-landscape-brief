@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #e2e8f0;
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(59,130,246,.18), transparent),
+              radial-gradient(900px 500px at 100% 10%, rgba(168,85,247,.16), transparent),
+              #050816;
+  background-attachment: fixed;
+}
+@layer components {
+  .glass { @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-lg shadow-black/30; }
+  .glass-hover { @apply transition duration-300 hover:-translate-y-1 hover:border-cyan-400/40 hover:shadow-cyan-500/10; }
+  .grad-text { @apply bg-gradient-to-r from-blue-400 via-cyan-300 to-purple-400 bg-clip-text text-transparent; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 via-cyan-500 to-purple-500 px-6 py-3 font-semibold text-white shadow-lg shadow-cyan-500/20 transition hover:scale-105 hover:shadow-cyan-500/40; }
+  .btn-ghost { @apply inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3 font-semibold text-slate-100 transition hover:border-cyan-400/50 hover:bg-white/10; }
+  .section { @apply mx-auto max-w-6xl px-4 py-20 sm:px-6; }
+}
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+@keyframes spin-slow { to { transform: rotate(360deg) } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: none } }
+.animate-float { animation: float 5s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 22s linear infinite; }
+.animate-fade-up { animation: fade-up .7s ease both; }
