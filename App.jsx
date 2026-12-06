@@ -1,12 +1,12 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Threats from './components/Threats'
-import Cases from './components/Cases'
-import Protection from './components/Protection'
-import Poster from './components/Poster'
-import References from './components/References'
-import About from './components/About'
-import Footer from './components/Footer'
+import Navbar from './Navbar'
+import Hero from './Hero'
+import Threats from './Threats'
+import Cases from './Cases'
+import Protection from './Protection'
+import Poster from './Poster'
+import References from './References'
+import About from './About'
+import Footer from './Footer'
 
 export default function App() {
   return (
